@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Lembar Jawaban Komputer (LJK) - SMK</title>
+    <style>
+        body { font-family: Arial, sans-serif; font-size: 10px; color: #0076BA; }
+        .container { width: 800px; border: 2px solid #000; padding: 20px; margin: auto; }
+        
+        /* Header Section */
+        .header { display: flex; border-bottom: 2px solid #0076BA; padding-bottom: 10px; }
+        .logo { width: 80px; text-align: center; }
+        .title { flex: 1; text-align: center; font-weight: bold; font-size: 18px; }
+        .instructions { width: 300px; border: 1px solid #0076BA; padding: 5px; font-size: 9px; color: black; }
+
+        /* Nama Peserta Section */
+        .name-section { margin-top: 15px; border: 1px solid #0076BA; padding: 5px; }
+        .grid-row { display: flex; }
+        .bubble-col { display: flex; flex-direction: column; align-items: center; width: 22px; }
+        .bubble { width: 14px; height: 14px; border: 1px solid #0076BA; border-radius: 50%; margin: 1px 0; display: flex; align-items: center; justify-content: center; font-size: 8px; }
+
+        /* Answers Section */
+        .answers-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 20px; border-top: 2px solid #0076BA; padding-top: 10px; }
+        .answer-row { display: flex; align-items: center; margin-bottom: 3px; }
+        .q-num { width: 20px; font-weight: bold; color: black; }
+        .choice { width: 16px; height: 16px; border: 1px solid #0076BA; border-radius: 50%; margin: 0 2px; text-align: center; line-height: 16px; font-size: 9px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">
+            <div style="font-size: 8px;">TUT WURI HANDAYANI</div>
+        </div>
+        <div class="title">
+            DEPARTEMEN PENDIDIKAN NASIONAL<br>
+            UJIAN NASIONAL SMK<br>
+            TAHUN PELAJARAN 2013/2014
+        </div>
+        <div class="instructions">
+            <strong>PETUNJUK PENGISIAN:</strong><br>
+            1. Isilah hanya dengan pensil 2B...
+        </div>
+    </div>
+
+    <div style="background-color: #0076BA; color: white; text-align: center; padding: 3px; margin: 10px 0; font-weight: bold;">
+        LEMBAR JAWABAN KOMPUTER
+    </div>
+
+    <!-- Nama Peserta Area (Simplified Grid) -->
+    <div class="name-section">
+        <div style="text-align: center; font-weight: bold; margin-bottom: 5px;">NAMA PESERTA</div>
+        <div class="grid-row">
+            <!-- Contoh 1 kolom grid huruf A-Z -->
+            <script>
+                for(let i=0; i<20; i++) {
+                    document.write('<div class="bubble-col"><div style="border:1px solid #0076BA; width:18px; height:18px; margin-bottom:5px;"></div>');
+                    "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach(char => {
+                        document.write(`<div class="bubble">${char}</div>`);
+                    });
+                    document.write('</div>');
+                }
+            </script>
+        </div>
+    </div>
+
+    <!-- Answers Area -->
+    <div style="text-align: center; font-weight: bold; margin-top: 20px;">JAWABAN</div>
+    <div class="answers-grid">
+        <script>
+            for(let i=1; i<=50; i++) {
+                document.write(`
+                    <div class="answer-row">
+                        <span class="q-num">${i}.</span>
+                        <div class="choice">A</div>
+                        <div class="choice">B</div>
+                        <div class="choice">C</div>
+                        <div class="choice">D</div>
+                        <div class="choice">E</div>
+                    </div>
+                `);
+            }
+        </script>
+    </div>
+</div>
+
+</body>
+</html>
