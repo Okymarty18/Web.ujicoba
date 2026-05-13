@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struk Jamtos Editable</title>
+    <style>
+        body { background-color: #f0f0f0; display: flex; justify-content: center; padding: 20px; }
+        /* Menggunakan font monospace agar mirip struk asli */
+        .receipt { 
+            background: white; 
+            width: 350px; 
+            padding: 20px; 
+            box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+            font-family: 'Courier New', Courier, monospace; 
+            font-size: 14px;
+            color: #333;
+        }
+        .center { text-align: center; }
+        .dashed-line { border-top: 1px dashed #000; margin: 10px 0; }
+        .flex-row { display: flex; justify-content: space-between; margin: 2px 0; }
+        .bold { font-weight: bold; }
+        /* Indikator bahwa elemen bisa diedit */
+        [contenteditable="true"]:hover { background-color: #fff9c4; outline: 1px solid #ffeb3b; }
+        [contenteditable="true"]:focus { background-color: #fffde7; outline: 2px solid #fbc02d; }
+    </style>
+</head>
+<body>
+
+<div class="receipt">
+    <div class="center" contenteditable="true">
+        TRONA SUPERMARKET @JAMTOS<br>
+        Hemat Uang Belanja Anda
+    </div>
+
+    <div class="dashed-line"></div>
+
+    <div class="flex-row" contenteditable="true">
+        <span>20/09/2022 15:18:46</span>
+        <span>026000085 Cindy Nabilla</span>
+    </div>
+
+    <div class="dashed-line"></div>
+
+    <div class="flex-row" contenteditable="true">
+        <span>0499870 GOLDA COFFE CAPPUCINO</span>
+        <span>2,700</span>
+    </div>
+
+    <div class="dashed-line"></div>
+
+    <div class="flex-row" contenteditable="true">
+        <span>Sub Total :</span>
+        <span>2,700</span>
+    </div>
+    
+    <div class="flex-row bold" style="font-size: 18px;" contenteditable="true">
+        <span>Total :</span>
+        <span>2,700</span>
+    </div>
+
+    <div class="flex-row" contenteditable="true">
+        <span>Cash</span>
+        <span>5,000</span>
+    </div>
+
+    <div class="flex-row" contenteditable="true">
+        <span>Kembali</span>
+        <span>-2,300</span>
+    </div>
+
+    <br>
+    <div class="center" style="font-size: 12px;" contenteditable="true">
+        TRONA SUPERMARKET @JAMTOS<br>
+        Follow Instagram @TRONA_JAMTOS_Supermark<br>
+        BELANJA Online Whatsapp aja<br>
+        TRONA SUPERMARKET @ JAMTOS<br>
+        082250694388 (Whatsapp Only)<br>
+        TRONA Department Store @ JAMTOS<br>
+        081318950325 (Whatsapp Only)<br>
+        SALEMBA Toko Buku @ JAMTOS<br>
+        081318950318 (Whatsapp Only)<br><br>
+        SETIAP PEMBELANJAAN PRODUK RICHEESE<br>
+        SENILAI Rp. 30.000,- MENDAPATKAN POTONGA<br>
+        HARGA SENILAI Rp. 3.000,-
+    </div>
+</div>
+
+</body>
+</html>
